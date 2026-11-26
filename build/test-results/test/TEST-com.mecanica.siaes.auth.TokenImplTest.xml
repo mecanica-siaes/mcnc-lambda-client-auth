@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mecanica.siaes.auth.TokenImplTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-11-14T13:56:13.954Z" hostname="192.168.0.29" time="0.032">
+  <properties/>
+  <testcase name="generateTokenNullTest()" classname="com.mecanica.siaes.auth.TokenImplTest" time="0.018">
+    <failure message="org.opentest4j.AssertionFailedError: Não pode ser nulo o token!" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Não pode ser nulo o token!
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at com.mecanica.siaes.auth.TokenImplTest.generateTokenNullTest(TokenImplTest.java:29)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
